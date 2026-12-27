@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Thrisha Prasad, Computer Science and Engineering undergraduate.">
+  <title>Thrisha Prasad | Portfolio</title>
+  <style>
+    :root { --ink:#202938; --muted:#667085; --accent:#315b83; --line:#e7ebf0; --paper:#ffffff; --soft:#f5f7fa; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--ink); background:var(--paper); line-height:1.65; }
+    a { color:var(--accent); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .wrap { width:min(1000px, 90%); margin:auto; }
+    header { border-bottom:1px solid var(--line); background:#fff; position:sticky; top:0; z-index:5; }
+    nav { min-height:66px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { font-weight:700; letter-spacing:.2px; }
+    .navlinks { display:flex; flex-wrap:wrap; gap:20px; font-size:.92rem; }
+    .hero { padding:92px 0 76px; background:linear-gradient(180deg,#f7f9fc 0%,#fff 100%); }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:1.5px; text-transform:uppercase; }
+    h1 { font-size:clamp(2.4rem,6vw,4rem); line-height:1.1; margin:12px 0; letter-spacing:-1.8px; }
+    .hero p { max-width:700px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:7px; background:var(--accent); color:#fff; font-weight:600; }
+    .btn.secondary { background:#fff; color:var(--accent); border:1px solid #cbd5e1; }
+    section { padding:62px 0; border-bottom:1px solid var(--line); }
+    h2 { font-size:1.65rem; margin:0 0 22px; letter-spacing:-.4px; }
+    .intro { max-width:780px; color:#475467; }
+    .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .card { padding:22px; border:1px solid var(--line); border-radius:10px; background:#fff; }
+    .card h3 { margin:0 0 5px; font-size:1.08rem; }
+    .meta { color:var(--muted); font-size:.9rem; margin-bottom:12px; }
+    .card p, .card li { color:#475467; font-size:.95rem; }
+    .card ul { padding-left:19px; margin-bottom:0; }
+    .skills { display:flex; flex-wrap:wrap; gap:9px; }
+    .tag { padding:7px 11px; border-radius:6px; background:var(--soft); color:#344054; font-size:.9rem; border:1px solid var(--line); }
+    .contact { background:#f8fafc; border-radius:10px; padding:26px; }
+    footer { padding:25px 0; color:var(--muted); font-size:.88rem; }
+    @media(max-width:700px) { nav { align-items:flex-start; flex-direction:column; padding:14px 0; } .navlinks { gap:12px; } .hero { padding:65px 0 55px; } .grid { grid-template-columns:1fr; } section { padding:48px 0; } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Thrisha Prasad</a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a>
+      <a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main id="home">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Computer Science & Engineering</div>
+      <h1>Hi, I'm Thrisha Prasad.</h1>
+      <p>Computer Science undergraduate interested in building practical web applications and AI-powered solutions. I work across front-end and back-end development, with experience in responsive design, machine learning integrations and modern application technologies.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn secondary" href="mailto:thrishaprasad49@gmail.com">Contact Me</a>
+      </div>
+    </div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <h2>About Me</h2>
+    <p class="intro">I am a Computer Science and Engineering undergraduate at Vidyavardhaka College of Engineering, Mysuru. I enjoy developing useful software, learning new technologies and solving problems through practical projects. My interests include full-stack development, AI, machine learning and cloud-based applications.</p>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <h2>Education</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
+        <div class="meta">Vidyavardhaka College of Engineering · Mysuru, Karnataka</div>
+        <p>August 2022 – August 2027</p>
+      </article>
+      <article class="card">
+        <h3>Diploma in Computer Science</h3>
+        <div class="meta">JSS Polytechnic · Mysuru, Karnataka</div>
+        <p>2021 – 2024</p>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <h2>Technical Skills</h2>
+    <div class="card">
+      <p><strong>Programming Languages</strong></p><div class="skills"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">JavaScript</span></div>
+      <p><strong>Frameworks & Libraries</strong></p><div class="skills"><span class="tag">React.js</span><span class="tag">Node.js</span><span class="tag">Flask</span><span class="tag">Tailwind CSS</span></div>
+      <p><strong>Databases</strong></p><div class="skills"><span class="tag">MongoDB</span><span class="tag">Firebase</span><span class="tag">MySQL</span></div>
+      <p><strong>AI & GenAI</strong></p><div class="skills"><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">LLMs</span><span class="tag">NLP</span><span class="tag">Embeddings</span><span class="tag">Vector Search</span><span class="tag">Ollama</span></div>
+      <p><strong>Tools & Technologies</strong></p><div class="skills"><span class="tag">Git</span><span class="tag">Figma</span><span class="tag">Vite</span><span class="tag">JWT</span></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Behavioral Authentication System</h3><div class="meta">AI + Web · React.js, Node.js, Express, MongoDB, Flask, Python, scikit-learn</div>
+        <ul>
+          <li>Developed continuous user authentication using keystroke dynamics and mouse movement biometrics.</li>
+          <li>Implemented an ML service with a Voting Classifier and Isolation Forest for anomaly detection.</li>
+          <li>Built APIs for biometric feature extraction, trust scoring and JWT-based session management.</li>
+          <li>Created a React dashboard for monitoring login behaviour and authentication scores.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Ctrl+Kitchn – AI-Powered Kitchen Inventory & Expiry Assistant</h3><div class="meta">Python, FastAPI, RAG, LangChain, Ollama, NLP, Embeddings, Vector Search</div>
+        <ul>
+          <li>Built an AI kitchen assistant for expiry tracking, inventory insights and recipe recommendations.</li>
+          <li>Designed a RAG pipeline using embeddings and vector search to retrieve relevant inventory data.</li>
+          <li>Integrated a local Ollama LLM for context-aware responses and local deployment.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>IntelliSound – AI-Based Sound Detection & Alert System</h3><div class="meta">Python, Flask, PyTorch, Librosa, Twilio API</div>
+        <ul>
+          <li>Developed a deep-learning system for real-time environmental sound detection.</li>
+          <li>Built a continuous audio-monitoring pipeline and integrated automated SMS alerts using Twilio.</li>
+          <li>Designed a dashboard to display detection confidence scores and notifications.</li>
+        </ul>
+      </article>
+    </div>
+  </div></section>
+
+  <section id="achievements"><div class="wrap">
+    <h2>Achievements & Activities</h2>
+    <article class="card">
+      <h3>First Place – HackAbhigna 2025</h3>
+      <div class="meta">Hackathon · 2025</div>
+      <p>Won first place by designing and developing a functional web application under time constraints, demonstrating rapid prototyping, teamwork and problem-solving.</p>
+    </article>
+    <article class="card" style="margin-top:16px">
+      <h3>Web Development & Cloud Applications</h3>
+      <div class="meta">Self-directed learning · 2023 – Present</div>
+      <p>Built and deployed web applications to strengthen front-end and back-end development skills, cloud platform knowledge and responsive design practices.</p>
+    </article>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <h2>Contact</h2>
+    <div class="contact">
+      <p>I'm open to opportunities to learn, collaborate and contribute to software development projects.</p>
+      <p><strong>Email:</strong> <a href="mailto:thrishaprasad49@gmail.com">thrishaprasad49@gmail.com</a></p>
+      <p><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/thrishaprasad-4b7772294" target="_blank" rel="noopener">linkedin.com/in/thrishaprasad-4b7772294</a></p>
+      <p><strong>Location:</strong> Mandya, Karnataka, India</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap">© 2026 Thrisha Prasad. All rights reserved.</div></footer>
+</body>
+</html>
